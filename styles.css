@@ -1,0 +1,68 @@
+* {
+    background-color: #343F3E ;
+}
+
+.header{
+    block-size: 10vw;
+    background-color: #DCEDFF;
+    text-align: center;
+    
+}
+
+.article{
+    block-size: 10vw;
+    block-size: 50vh;
+    background-color: #94B0DA;
+    padding-right: 5%;
+    width: 55vw;
+    text-align: left;
+    font-size: 150%;
+    position: float;
+}
+
+.idk1{
+    /* Spacing ra ni*/
+}
+
+.aside_text{
+    width: 27.5vw;
+    background-color: #8F91A2;
+    padding-left: 5%;
+    block-size: 5vw;
+    block-size: 50vh;
+    text-align:right;
+    font-size: 150%;
+}
+
+.idk2{
+    /* Spacing ra ni*/
+}
+.section_1{
+    background-color: #505A5B;
+    width: 50vw;
+    text-align: left;
+    
+}
+
+.idk3{
+    /* Spacing ra ni*/
+}
+
+.section_2{
+    background-color: #505A5B;
+    width: 50vw;
+    text-align: right;
+}
+
+.idk4{
+    /* Spacing ra ni*/
+}
+
+.footer{
+    background-color: #505A5B;
+    text-align: center;
+    block-size: 2vw;
+}
+@media screen {
+    
+}
